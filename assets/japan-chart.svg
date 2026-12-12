@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 864" role="img" aria-labelledby="title desc">
+<title id="title">日本女性主导综艺｜代表案例年度类型分布</title>
+<desc id="desc">1975—2026 · 2000年后按首播年份、独立改版及明确新季计数 · 早期探索单独列示。含堆叠柱状图、早期节目时间轴和图例。</desc>
+
+<style>text{font-family:Arial,"Microsoft YaHei",sans-serif;fill:#574965}.title{font-size:34px;font-weight:700}.sub{font-size:16px;fill:#877597}.small{font-size:13px;fill:#877597}.axis{font-size:12px;fill:#80748f}.grid{stroke:#e8dff0;stroke-width:1}.bar:hover{opacity:.76}@keyframes chartRise{from{transform:scaleY(.05);opacity:.2}to{transform:scaleY(1);opacity:1}}.bar rect{transform-box:fill-box;transform-origin:center bottom;animation:chartRise .7s cubic-bezier(.2,.75,.2,1) both}g.bar:nth-of-type(1) rect{animation-delay:0ms}g.bar:nth-of-type(2) rect{animation-delay:24ms}g.bar:nth-of-type(3) rect{animation-delay:48ms}g.bar:nth-of-type(4) rect{animation-delay:72ms}g.bar:nth-of-type(5) rect{animation-delay:96ms}g.bar:nth-of-type(6) rect{animation-delay:120ms}g.bar:nth-of-type(7) rect{animation-delay:144ms}g.bar:nth-of-type(8) rect{animation-delay:168ms}g.bar:nth-of-type(9) rect{animation-delay:192ms}g.bar:nth-of-type(10) rect{animation-delay:216ms}g.bar:nth-of-type(11) rect{animation-delay:240ms}g.bar:nth-of-type(12) rect{animation-delay:264ms}g.bar:nth-of-type(13) rect{animation-delay:288ms}g.bar:nth-of-type(14) rect{animation-delay:312ms}g.bar:nth-of-type(15) rect{animation-delay:336ms}g.bar:nth-of-type(16) rect{animation-delay:360ms}g.bar:nth-of-type(17) rect{animation-delay:384ms}g.bar:nth-of-type(18) rect{animation-delay:408ms}g.bar:nth-of-type(19) rect{animation-delay:432ms}g.bar:nth-of-type(20) rect{animation-delay:456ms}g.bar:nth-of-type(21) rect{animation-delay:480ms}g.bar:nth-of-type(22) rect{animation-delay:504ms}g.bar:nth-of-type(23) rect{animation-delay:528ms}g.bar:nth-of-type(24) rect{animation-delay:552ms}g.bar:nth-of-type(25) rect{animation-delay:576ms}g.bar:nth-of-type(26) rect{animation-delay:600ms}g.bar:nth-of-type(27) rect{animation-delay:624ms}@media(prefers-reduced-motion:reduce){.bar rect{animation:none!important}}.legend{font-size:15px}.timeline{fill:#f5f0f9}.te{font-size:13px;fill:#655a70}.ey{font-size:14px;font-weight:700;fill:#766388}.note{font-size:12px;fill:#8f7480}</style>
+<text x="54" y="59" class="title">日本女性主导综艺｜代表案例的年度类型分布</text>
+<text x="56" y="94" class="sub">1975—2026 · 2000年后按首播年份、独立改版及明确新季计数 · 早期探索单独列示</text>
+<rect x="52" y="137" width="292" height="525" rx="14" class="timeline"/>
+<text x="74" y="174" style="font-size:21px;font-weight:700">2000年前｜早期探索</text>
+<text x="74" y="201" class="small">女性固定班底、偶像群体与女性主持</text>
+<line x1="91" y1="248" x2="91" y2="584" stroke="#bdccd9" stroke-width="3"/>
+<circle cx="91" cy="263" r="5" fill="#96adbf" stroke="white" stroke-width="2"/>
+<text x="112" y="268" class="ey">1975</text>
+<text x="112" y="289" class="te">《独占！女人的60分钟》</text>
+<text x="112" y="308" class="small">女性固定班底</text>
+<circle cx="91" cy="331" r="5" fill="#96adbf" stroke="white" stroke-width="2"/>
+<text x="112" y="336" class="ey">1983</text>
+<text x="112" y="357" class="te">《All Night Fuji》</text>
+<text x="112" y="376" class="small">女子大学生群体</text>
+<circle cx="91" cy="399" r="5" fill="#96adbf" stroke="white" stroke-width="2"/>
+<text x="112" y="404" class="ey">1985</text>
+<text x="112" y="425" class="te">《夕阳喵喵》</text>
+<text x="112" y="444" class="small">女性偶像群体</text>
+<circle cx="91" cy="467" r="5" fill="#96adbf" stroke="white" stroke-width="2"/>
+<text x="112" y="472" class="ey">1989</text>
+<text x="112" y="493" class="te">《邦普前所有的电视》</text>
+<text x="112" y="512" class="small">女性喜剧演员领衔</text>
+<circle cx="91" cy="535" r="5" fill="#96adbf" stroke="white" stroke-width="2"/>
+<text x="112" y="540" class="ey">1995</text>
+<text x="112" y="561" class="te">《快杰惠美美容频道》</text>
+<text x="112" y="580" class="small">女性领衔谈话</text>
+<text x="390" y="149" class="small">已收录代表案例数（档/季）</text>
+<line x1="390" y1="632.0" x2="1475" y2="632.0" class="grid"/>
+<text x="377" y="636.0" text-anchor="end" class="axis">0</text>
+<line x1="390" y1="443.5" x2="1475" y2="443.5" class="grid"/>
+<text x="377" y="447.5" text-anchor="end" class="axis">2</text>
+<line x1="390" y1="255.0" x2="1475" y2="255.0" class="grid"/>
+<text x="377" y="259.0" text-anchor="end" class="axis">4</text>
+<g class="bar"><title>2000年：1档/季</title>
+<rect x="398.4" y="537.8" width="23.3" height="94.2" fill="#9279bd"/>
+<text x="410.1" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="410.1" y="659" text-anchor="end" class="axis" transform="rotate(-48 410.1 659)">2000</text>
+</g>
+<g class="bar"><title>2001年：1档/季</title>
+<rect x="438.6" y="537.8" width="23.3" height="94.2" fill="#cf748a"/>
+<text x="450.3" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="450.3" y="659" text-anchor="end" class="axis" transform="rotate(-48 450.3 659)">2001</text>
+</g>
+<g class="bar"><title>2002年：0档/季</title>
+<text x="490.5" y="624.0" text-anchor="middle" class="axis">0</text>
+<text x="490.5" y="659" text-anchor="end" class="axis" transform="rotate(-48 490.5 659)">2002</text>
+</g>
+<g class="bar"><title>2003年：0档/季</title>
+<text x="530.6" y="624.0" text-anchor="middle" class="axis">0</text>
+<text x="530.6" y="659" text-anchor="end" class="axis" transform="rotate(-48 530.6 659)">2003</text>
+</g>
+<g class="bar"><title>2004年：1档/季</title>
+<rect x="559.2" y="537.8" width="23.3" height="94.2" fill="#a2a2b0"/>
+<text x="570.8" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="570.8" y="659" text-anchor="end" class="axis" transform="rotate(-48 570.8 659)">2004</text>
+</g>
+<g class="bar"><title>2005年：1档/季</title>
+<rect x="599.4" y="537.8" width="23.3" height="94.2" fill="#a2a2b0"/>
+<text x="611.0" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="611.0" y="659" text-anchor="end" class="axis" transform="rotate(-48 611.0 659)">2005</text>
+</g>
+<g class="bar"><title>2006年：2档/季</title>
+<rect x="639.5" y="443.5" width="23.3" height="188.5" fill="#a2a2b0"/>
+<text x="651.2" y="435.5" text-anchor="middle" class="axis">2</text>
+<text x="651.2" y="659" text-anchor="end" class="axis" transform="rotate(-48 651.2 659)">2006</text>
+</g>
+<g class="bar"><title>2007年：1档/季</title>
+<rect x="679.7" y="537.8" width="23.3" height="94.2" fill="#9279bd"/>
+<text x="691.4" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="691.4" y="659" text-anchor="end" class="axis" transform="rotate(-48 691.4 659)">2007</text>
+</g>
+<g class="bar"><title>2008年：1档/季</title>
+<rect x="719.9" y="537.8" width="23.3" height="94.2" fill="#9279bd"/>
+<text x="731.6" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="731.6" y="659" text-anchor="end" class="axis" transform="rotate(-48 731.6 659)">2008</text>
+</g>
+<g class="bar"><title>2009年：0档/季</title>
+<text x="771.8" y="624.0" text-anchor="middle" class="axis">0</text>
+<text x="771.8" y="659" text-anchor="end" class="axis" transform="rotate(-48 771.8 659)">2009</text>
+</g>
+<g class="bar"><title>2010年：1档/季</title>
+<rect x="800.3" y="537.8" width="23.3" height="94.2" fill="#9279bd"/>
+<text x="811.9" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="811.9" y="659" text-anchor="end" class="axis" transform="rotate(-48 811.9 659)">2010</text>
+</g>
+<g class="bar"><title>2011年：1档/季</title>
+<rect x="840.5" y="537.8" width="23.3" height="94.2" fill="#9279bd"/>
+<text x="852.1" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="852.1" y="659" text-anchor="end" class="axis" transform="rotate(-48 852.1 659)">2011</text>
+</g>
+<g class="bar"><title>2012年：0档/季</title>
+<text x="892.3" y="624.0" text-anchor="middle" class="axis">0</text>
+<text x="892.3" y="659" text-anchor="end" class="axis" transform="rotate(-48 892.3 659)">2012</text>
+</g>
+<g class="bar"><title>2013年：2档/季</title>
+<rect x="920.8" y="537.8" width="23.3" height="94.2" fill="#65a79f"/>
+<rect x="920.8" y="443.5" width="23.3" height="94.2" fill="#68a9cc"/>
+<text x="932.5" y="435.5" text-anchor="middle" class="axis">2</text>
+<text x="932.5" y="659" text-anchor="end" class="axis" transform="rotate(-48 932.5 659)">2013</text>
+</g>
+<g class="bar"><title>2014年：0档/季</title>
+<text x="972.7" y="624.0" text-anchor="middle" class="axis">0</text>
+<text x="972.7" y="659" text-anchor="end" class="axis" transform="rotate(-48 972.7 659)">2014</text>
+</g>
+<g class="bar"><title>2015年：1档/季</title>
+<rect x="1001.2" y="537.8" width="23.3" height="94.2" fill="#9279bd"/>
+<text x="1012.9" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="1012.9" y="659" text-anchor="end" class="axis" transform="rotate(-48 1012.9 659)">2015</text>
+</g>
+<g class="bar"><title>2016年：1档/季</title>
+<rect x="1041.4" y="537.8" width="23.3" height="94.2" fill="#65a79f"/>
+<text x="1053.1" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="1053.1" y="659" text-anchor="end" class="axis" transform="rotate(-48 1053.1 659)">2016</text>
+</g>
+<g class="bar"><title>2017年：2档/季</title>
+<rect x="1081.6" y="537.8" width="23.3" height="94.2" fill="#65a79f"/>
+<rect x="1081.6" y="443.5" width="23.3" height="94.2" fill="#829f68"/>
+<text x="1093.2" y="435.5" text-anchor="middle" class="axis">2</text>
+<text x="1093.2" y="659" text-anchor="end" class="axis" transform="rotate(-48 1093.2 659)">2017</text>
+</g>
+<g class="bar"><title>2018年：1档/季</title>
+<rect x="1121.8" y="537.8" width="23.3" height="94.2" fill="#a2a2b0"/>
+<text x="1133.4" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="1133.4" y="659" text-anchor="end" class="axis" transform="rotate(-48 1133.4 659)">2018</text>
+</g>
+<g class="bar"><title>2019年：2档/季</title>
+<rect x="1162.0" y="537.8" width="23.3" height="94.2" fill="#68a9cc"/>
+<rect x="1162.0" y="443.5" width="23.3" height="94.2" fill="#a2a2b0"/>
+<text x="1173.6" y="435.5" text-anchor="middle" class="axis">2</text>
+<text x="1173.6" y="659" text-anchor="end" class="axis" transform="rotate(-48 1173.6 659)">2019</text>
+</g>
+<g class="bar"><title>2020年：1档/季</title>
+<rect x="1202.1" y="537.8" width="23.3" height="94.2" fill="#e6a15b"/>
+<text x="1213.8" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="1213.8" y="659" text-anchor="end" class="axis" transform="rotate(-48 1213.8 659)">2020</text>
+</g>
+<g class="bar"><title>2021年：1档/季</title>
+<rect x="1242.3" y="537.8" width="23.3" height="94.2" fill="#65a79f"/>
+<text x="1254.0" y="529.8" text-anchor="middle" class="axis">1</text>
+<text x="1254.0" y="659" text-anchor="end" class="axis" transform="rotate(-48 1254.0 659)">2021</text>
+</g>
+<g class="bar"><title>2022年：2档/季</title>
+<rect x="1282.5" y="537.8" width="23.3" height="94.2" fill="#68a9cc"/>
+<rect x="1282.5" y="443.5" width="23.3" height="94.2" fill="#a2a2b0"/>
+<text x="1294.2" y="435.5" text-anchor="middle" class="axis">2</text>
+<text x="1294.2" y="659" text-anchor="end" class="axis" transform="rotate(-48 1294.2 659)">2022</text>
+</g>
+<g class="bar"><title>2023年：2档/季</title>
+<rect x="1322.7" y="537.8" width="23.3" height="94.2" fill="#e6a15b"/>
+<rect x="1322.7" y="443.5" width="23.3" height="94.2" fill="#a2a2b0"/>
+<text x="1334.4" y="435.5" text-anchor="middle" class="axis">2</text>
+<text x="1334.4" y="659" text-anchor="end" class="axis" transform="rotate(-48 1334.4 659)">2023</text>
+</g>
+<g class="bar"><title>2024年：3档/季</title>
+<rect x="1362.9" y="537.8" width="23.3" height="94.2" fill="#65a79f"/>
+<rect x="1362.9" y="443.5" width="23.3" height="94.2" fill="#e6a15b"/>
+<rect x="1362.9" y="349.2" width="23.3" height="94.2" fill="#a2a2b0"/>
+<text x="1374.5" y="341.2" text-anchor="middle" class="axis">3</text>
+<text x="1374.5" y="659" text-anchor="end" class="axis" transform="rotate(-48 1374.5 659)">2024</text>
+</g>
+<g class="bar"><title>2025年：3档/季</title>
+<rect x="1403.1" y="537.8" width="23.3" height="94.2" fill="#9279bd"/>
+<rect x="1403.1" y="443.5" width="23.3" height="94.2" fill="#e6a15b"/>
+<rect x="1403.1" y="349.2" width="23.3" height="94.2" fill="#a2a2b0"/>
+<text x="1414.7" y="341.2" text-anchor="middle" class="axis">3</text>
+<text x="1414.7" y="659" text-anchor="end" class="axis" transform="rotate(-48 1414.7 659)">2025</text>
+</g>
+<g class="bar"><title>2026年：3档/季</title>
+<rect x="1443.3" y="537.8" width="23.3" height="94.2" fill="#68a9cc"/>
+<rect x="1443.3" y="443.5" width="23.3" height="94.2" fill="#9279bd"/>
+<rect x="1443.3" y="349.2" width="23.3" height="94.2" fill="#a2a2b0"/>
+<text x="1454.9" y="341.2" text-anchor="middle" class="axis">3</text>
+<text x="1454.9" y="659" text-anchor="end" class="axis" transform="rotate(-48 1454.9 659)">2026</text>
+</g>
+<rect x="485" y="697" width="18" height="14" rx="2" fill="#65a79f"/>
+<text x="512" y="710" class="legend">生活类</text>
+<rect x="705" y="697" width="18" height="14" rx="2" fill="#68a9cc"/>
+<text x="732" y="710" class="legend">旅行类</text>
+<rect x="925" y="697" width="18" height="14" rx="2" fill="#9279bd"/>
+<text x="952" y="710" class="legend">游戏类</text>
+<rect x="1145" y="697" width="18" height="14" rx="2" fill="#e6a15b"/>
+<text x="1172" y="710" class="legend">演艺类</text>
+<rect x="485" y="728" width="18" height="14" rx="2" fill="#829f68"/>
+<text x="512" y="741" class="legend">体育类</text>
+<rect x="705" y="728" width="18" height="14" rx="2" fill="#cf748a"/>
+<text x="732" y="741" class="legend">竞技类</text>
+<rect x="925" y="728" width="18" height="14" rx="2" fill="#a2a2b0"/>
+<text x="952" y="741" class="legend">访谈类</text>
+<text x="55" y="802" class="small">统计说明：右侧为2000—2026年已收录代表案例；左侧早期节目不计入柱状图。非年度产量普查。</text>
+<text x="55" y="829" class="note">说明：年度总数与图例依据原图；分类色块按原图视觉结构重绘，未获底表，不作为分类型精确计数。</text>
+</svg>
+
